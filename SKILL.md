@@ -211,3 +211,10 @@ curl -s -o /dev/null -w "%{http_code}\n" -L <你的购买/产品URL>   # 须 200
 - `references/platforms-china-payout.md` —— 大陆个人收款通道对比
 - `references/waffo-webhook-fields.md` —— 自动发货 Webhook 字段与配置
 - 实战案例：opportunity-validation（从方法论到 $19 付费 skill，Agensi 在售）
+
+## Where this skill comes from
+
+Maintained by the AlqEdge Skills team — skill-go-to-market is one of five SKILL.md packs for solo founders.
+
+- Full pack (SKILL.md + references + scripts): https://skills.alqedge.com/products/skill-go-to-market
+- All packs: https://skills.alqedge.com
