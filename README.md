@@ -1,5 +1,13 @@
 # Skill Go-To-Market
 
+> **Install in one line:** `npx skills add zengyu199009/skill-go-to-market`
+>
+> **Full pack** (references, scripts, demo report) → [skills.alqedge.com/products/skill-go-to-market](https://skills.alqedge.com/products/skill-go-to-market)
+>
+> Free Lite version is this repo. The paid pack is for people who want the calculators, the real 2026 baselines and a worked example — not a paywall on the basics.
+
+---
+
 **Get your AI skill listed, priced, and sold on the right marketplaces — without guessing what the platform wants.**
 
 This skill turns any agent (Claude Code, Cursor, OpenClaw, Codex…) into a go-to-market operator for your AI skill products: marketplace selection, listing content, pricing strategy, and launch checklist — built from real hands-on listing experience across Waffo, Agensi, PromptBase, MCP Market and more.
